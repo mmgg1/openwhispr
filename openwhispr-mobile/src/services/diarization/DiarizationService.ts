@@ -15,7 +15,7 @@ import type { NewSegment, NewSpeaker, Speaker } from '@/data/types';
  * Absorbs speaker blips shorter than this duration into the preceding segment.
  * Caller can override via ProcessMeetingInput.minSegmentMs.
  */
-export const DEFAULT_MIN_SEGMENT_MS = 1500;
+export const DEFAULT_MIN_SEGMENT_MS = 0;
 
 export interface DiarizationDeps {
   transcribe: (
